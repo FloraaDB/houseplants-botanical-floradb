@@ -24,6 +24,7 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="fr_FR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <!-- Open Graph / Social Meta -->
@@ -151,10 +152,11 @@
   "@type": "Dataset",
   "name": "FloraDB — Conjunto de dados de cuidados e toxicidade para pets de plantas de interior",
   "alternateName": "FloraDB Houseplant Dataset",
-  "description": "Conjunto de dados curado de 270 plantas de interior com métricas quantitativas de cuidado — limites de luz (lux), intervalos de rega em dias, faixas de temperatura e umidade — vinculadas à toxicidade para cães e gatos da ASPCA e a nomes conferidos com o backbone taxonômico do GBIF. Inclui uma camada de toxicidade da ASPCA com 891 registros e um índice taxonômico de 20.000+ espécies. Cada registro traz uma URL de origem para nova verificação.",
+  "description": "Um conjunto de dados curado de 270 plantas de interior de 54 famílias botânicas com métricas quantitativas de cuidados (limiares de luz em lux, intervalos de rega em dias, faixas de temperatura e umidade), vinculadas à toxicidade para cães e gatos da ASPCA e a nomes conferidos com o backbone do GBIF. O snapshot pago acrescenta uma camada de toxicidade da ASPCA com 891 registros, um índice taxonômico de 20.000+ espécies e 683 espécies enriquecidas, em SQLite, CSV e JSON. A toxicidade vem da entrada da ASPCA para a espécie, é inferida da listagem da ASPCA para o gênero ou fica como unknown: nunca presumida segura. Há uma amostra gratuita em CSV com 100 plantas.",
   "url": "https://floradb.dataengineered.io/pt-br/",
   "sameAs": [
     "https://www.kaggle.com/datasets/dataengineered/floradb-houseplants-care-sample",
+    "https://huggingface.co/datasets/Ichlibitiche/floradb-houseplants-care-sample",
     "https://floradb.dataengineered.io/"
   ],
   "keywords": [
@@ -168,36 +170,122 @@
     "conjunto de dados botânico"
   ],
   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-  "isAccessibleForFree": true,
+  "isAccessibleForFree": false,
+  "version": "2026.11",
+  "dateModified": "2026-11-06",
   "creator": {
     "@type": "Organization",
-    "name": "FloraDB",
-    "url": "https://floradb.dataengineered.io/pt-br/"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
   "variableMeasured": [
-    "scientific name (GBIF-accepted)",
-    "common name",
-    "botanical family",
-    "min/max light in Lux",
-    "watering frequency in days",
-    "temperature range",
-    "humidity",
-    "toxic to dogs",
-    "toxic to cats",
-    "clinical toxicity symptoms"
+    {
+      "@type": "PropertyValue",
+      "name": "scientific_name",
+      "description": "Binômio latino canônico aceito pelo GBIF"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "common_name",
+      "description": "Nome popular principal em inglês"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "family",
+      "description": "Família botânica (backbone do GBIF)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "light_requirement_level",
+      "description": "Categoria de luz, de Low a Direct Sun"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "min_lux",
+      "description": "Luz mínima para crescimento ativo, em lux",
+      "unitText": "lx"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "max_lux",
+      "description": "Luz máxima tolerada antes de as folhas queimarem, em lux",
+      "unitText": "lx"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "watering_frequency_days",
+      "description": "Intervalo de rega recomendado, em dias",
+      "unitText": "d"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "min_temp_celsius",
+      "description": "Temperatura ambiente mínima saudável",
+      "unitText": "°C"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "max_temp_celsius",
+      "description": "Temperatura ambiente máxima saudável",
+      "unitText": "°C"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ideal_humidity_percent",
+      "description": "Umidade relativa alvo",
+      "unitText": "%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "is_toxic_to_dogs",
+      "description": "Tóxica para cães; vazio quando a toxicidade é unknown"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "is_toxic_to_cats",
+      "description": "Tóxica para gatos; vazio quando a toxicidade é unknown"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "toxicity_symptoms",
+      "description": "Sinais clínicos de ingestão listados pela ASPCA"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "toxicity_status",
+      "description": "Origem da determinação de toxicidade: entrada da ASPCA para a espécie, inferência pelo gênero ou unknown"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "care_confidence",
+      "description": "Como os valores de cuidados foram definidos: redigidos à mão, normalizados por família ou valor genérico padrão"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "gbif_usage_key",
+      "description": "Chave de uso do backbone do GBIF"
+    }
   ],
   "distribution": [
     {
       "@type": "DataDownload",
+      "name": "Amostra gratuita do FloraDB (100 plantas, CSV)",
       "encodingFormat": "text/csv",
       "contentUrl": "https://floradb.dataengineered.io/samples/floradb_sample.csv"
-    },
-    {
-      "@type": "DataDownload",
-      "encodingFormat": "application/zip",
-      "contentUrl": "https://www.kaggle.com/datasets/dataengineered/floradb-houseplants-care-sample"
     }
   ],
+  "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buy.stripe.com/fZuaEY3kYgDA9vR2I838400?client_reference_id=floradb_pt-br_home"
+  },
   "inLanguage": "pt-BR"
 }
 </script>
@@ -219,7 +307,7 @@
       "name": "Como as necessidades de luz e rega são quantificadas no FloraDB?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Em vez de rótulos subjetivos como 'luz média' ou 'regar quando secar', o FloraDB fornece faixas quantitativas exatas: necessidades mínima e máxima de luz em lux (ex.: 1.500 a 5.000 lux para Monstera deliciosa) e intervalos de frequência de rega em dias com base em perfis climáticos internos padrão."
+        "text": "Em vez de rótulos subjetivos como \"luz média\" ou \"regar quando estiver seco\", o FloraDB traz faixas numéricas: luz mínima e máxima em lux (por exemplo, de 1.500 a 5.000 lux para Monstera deliciosa) e um intervalo de rega em dias, com base em perfis climáticos padrão de ambientes internos. São valores normalizados por categoria, não medições por planta."
       }
     },
     {
@@ -232,10 +320,42 @@
     },
     {
       "@type": "Question",
-      "name": "Quais formatos de banco de dados e exportações estão incluídos no snapshot do FloraDB?",
+      "name": "Quais arquivos e formatos o snapshot do FloraDB inclui?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O snapshot do FloraDB para download inclui um arquivo de banco de dados SQLite relacional normalizado (.db) junto com exportações limpas em CSV e JSON (floradb_sample.csv), prontas para importação direta em Python pandas, R, pipelines SQL ou aplicações web modernas."
+        "text": "O snapshot pago é um único arquivo ZIP: um banco de dados SQLite relacional (floradb_core.sqlite), um dump SQL portátil (floradb_core.sql) e cada tabela em CSV e em JSON, além de um README e da licença comercial. Ele carrega diretamente em Python pandas, R, pipelines SQL ou aplicações web. A amostra gratuita é um único arquivo CSV, floradb_sample.csv."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que a amostra gratuita contém e como ela difere do snapshot completo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A amostra gratuita, floradb_sample.csv, contém 100 plantas de 28 famílias com as mesmas colunas do núcleo de cuidados, sob CC BY-NC 4.0 (uso não comercial). Ela mistura de propósito toxicidade em nível de espécie, inferida do gênero e unknown, para que você veja como os indicadores funcionam. O snapshot completo tem todas as 270 plantas do núcleo de cuidados em 54 famílias, além da camada de toxicidade da ASPCA com 891 registros, do índice taxonômico de 20.000+ espécies e de 683 espécies enriquecidas, em SQLite, CSV e JSON."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usar o FloraDB em um aplicativo comercial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, com o snapshot pago. A licença permite que uma organização use os dados internamente e os integre a seus próprios aplicativos, produtos e serviços, inclusive comerciais, desde que o conjunto de dados em si não seja revendido nem redistribuído como produto de dados independente. Cite o GBIF onde você mostrar a taxonomia e dê crédito à ASPCA onde mostrar a toxicidade. As referências de imagem têm licenças próprias: só as linhas com image_commercial_safe = 1 estão liberadas para uso comercial. A amostra gratuita tem licença CC BY-NC 4.0, apenas para uso não comercial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Com que frequência o FloraDB é atualizado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Todo mês. Cada execução mensal confere novamente com o GBIF todos os nomes do núcleo de cuidados, completa o enriquecimento de espécies e reconstrói o snapshot; a camada de toxicidade da ASPCA é coletada de novo mais ou menos uma vez por trimestre. Uma compra entrega a versão mensal mais recente. Os dados atuais são do snapshot de 2026-11-06 (edição 2026.11); a lista da ASPCA foi coletada pela última vez em 2026-07-06."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os valores de cuidados são medidos para cada planta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. São uma normalização de referências hortícolas padrão, não leituras de instrumentos: uma categoria de luz corresponde a uma faixa fixa de lux, e rega, temperatura e umidade vêm de perfis por tipo de planta e por família. A coluna care_confidence indica como cada linha foi definida: 69 plantas são redigidas à mão (high), 137 são normalizadas por família (medium) e 64 usam um valor genérico padrão (low)."
       }
     }
   ],
@@ -551,6 +671,21 @@
     .success-box { display: none; margin-top: 22px; padding: 28px; border: 1px solid var(--accent); background: var(--bg-paper); }
     .success-title { font-family: 'Fraunces', serif; font-size: 1.3rem; font-weight: 700; color: var(--accent); }
 
+    /* ── Product copy (who it is for, fields, download contents) ── */
+    .prose { max-width: 62rem; margin-top: 48px; }
+    .prose h3 { font-family: 'Fraunces', serif; font-size: 1.55rem; font-weight: 600; margin: 34px 0 12px; }
+    .prose h3:first-child { margin-top: 0; }
+    .prose p, .prose li { font-size: 0.9rem; color: var(--text-muted); }
+    .prose p + p, .prose p + ul, .prose ul + p, .prose .table-wrapper + p { margin-top: 14px; }
+    .prose ul { margin-left: 1.2rem; display: flex; flex-direction: column; gap: 8px; }
+    .prose strong { color: var(--text-ink); font-weight: 600; }
+    .prose a { color: var(--accent); text-decoration: underline; }
+    .prose code, .data-table code { font-family: 'JetBrains Mono', monospace; color: var(--accent); font-size: 0.82em; }
+    .prose .table-wrapper { margin-top: 16px; }
+    .data-table td { white-space: normal; vertical-align: top; }
+    .data-table td:first-child { white-space: nowrap; }
+    .data-table td.num { text-align: right; font-family: 'JetBrains Mono', monospace; }
+
     footer { border-top: 1px solid var(--rule-color); padding: 44px 32px; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; opacity: 0.7; }
     .footer-inner { max-width: 1360px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
     .footer-inner a { text-decoration: underline; }
@@ -706,7 +841,7 @@
 <div class="method-card">
 <div class="method-index">Camada ii · Segurança</div>
 <div class="method-title">toxicidade para pets ASPCA</div>
-<p class="method-body">Determinações para cães e gatos com sinais clínicos de ingestão. <code>toxicity_status</code> é <code>aspca_verified</code>, de forma conservadora <code>genus_inferred</code>, ou <code>unknown</code> — <strong>nunca presumimos "segura".</strong></p>
+<p class="method-body">Determinações para cães e gatos com sinais clínicos de ingestão. <code>toxicity_status</code> é <code>aspca_verified</code>, de forma conservadora <code>aspca_genus_inferred</code>, ou <code>unknown</code> — <strong>nunca presumimos "segura".</strong></p>
 </div>
 <div class="method-card">
 <div class="method-index">Camada iii · Cuidados</div>
@@ -719,6 +854,60 @@
 <div class="figure"><div class="figure-num">891</div><div class="figure-label">Registros de toxicidade da ASPCA</div></div>
 <div class="figure"><div class="figure-num">20k+</div><div class="figure-label">Índice taxonômico de espécies</div></div>
 <div class="figure"><div class="figure-num">683</div><div class="figure-label">Espécies enriquecidas</div></div>
+</div>
+<div class="prose">
+<h3>O que é o FloraDB</h3>
+<p>O FloraDB é um conjunto de dados de referência sobre plantas de interior feito para software. Cada uma das suas 270 plantas do núcleo de cuidados é um registro que reúne três coisas: um nome científico conferido com o GBIF Taxonomic Backbone, metas de cuidados expressas em números (lux, dias, °C, % de umidade) e uma determinação de toxicidade para cães e gatos tirada das listas do ASPCA Animal Poison Control. Toda planta tem todas as métricas de cuidados. A toxicidade está determinada para 63% delas; as demais são marcadas como <code>unknown</code> em vez de preenchidas com um palpite.</p>
+<p>Em volta do núcleo de cuidados há três camadas mais amplas: 891 registros de toxicidade da ASPCA com sinais clínicos, 683 espécies enriquecidas com nomes vernáculos, área nativa e referências de imagem, e um índice taxonômico de 20.000+ espécies. O índice traz apenas nomes e famílias, sem dados de cuidados, então amplia as buscas por nome sem fingir que sabe cultivar essas plantas.</p>
+<h3>Para quem é</h3>
+<ul>
+<li><strong>Aplicativos de identificação e cuidados de plantas</strong> que mostram metas de cuidados e uma resposta sobre segurança para pets ao lado de uma espécie identificada.</li>
+<li><strong>Vasos inteligentes IoT</strong> que precisam de metas de lux e intervalos de rega como valores legíveis por máquina, por exemplo para comparar a leitura de um sensor de luz com <code>min_lux</code> e <code>max_lux</code>.</li>
+<li><strong>Recursos do tipo "Esta planta é segura para o meu gato?"</strong> apoiados em determinações da ASPCA, em que uma planta desconhecida continua desconhecida.</li>
+<li><strong>Engenheiros de dados, analistas e equipes de ML</strong> que criam corpora, índices de recuperação ou modelos sobre cuidados com plantas de interior e botânica, e que precisam de nomes aceitos, identificadores estáveis e um rastro de procedência.</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Field guide · columns of each plant record -->
+<section class="section" id="fields">
+<div class="container">
+<div class="plate-header">
+<span class="plate-leaf"></span>
+<h2><span class="plate-no">Guia de campos</span> · As colunas de cada registro de planta</h2>
+<span class="plate-line"></span>
+<span>25 colunas</span>
+</div>
+<div class="prose" style="margin-top:0;">
+<p>O CSV da amostra gratuita usa as colunas abaixo. O conjunto de dados completo traz os mesmos campos distribuídos em suas tabelas relacionais, em SQLite, CSV e JSON; lá as duas colunas de lux se chamam <code>min_lux_threshold</code> e <code>max_lux_threshold</code>. A tabela mostra as colunas principais e a parcela das 270 plantas do núcleo de cuidados que têm um valor; o <a href="/DATA_DICTIONARY.md">dicionário de dados</a> documenta todas as 25.</p>
+<div class="table-wrapper">
+<table class="data-table">
+<thead>
+<tr><th>Coluna</th><th>Tipo</th><th>O que contém</th><th>Cobertura</th></tr>
+</thead>
+<tbody>
+<tr><td><code>scientific_name</code></td><td>texto</td><td>Binômio latino canônico aceito pelo GBIF</td><td class="num">100%</td></tr>
+<tr><td><code>synonym_scientific_name</code></td><td>texto</td><td>Sinônimo hortícola ou comercial muito usado, quando difere</td><td class="num">11%</td></tr>
+<tr><td><code>common_name</code>, <code>family</code></td><td>texto</td><td>Nome popular principal em inglês; família botânica (backbone do GBIF)</td><td class="num">100%</td></tr>
+<tr><td><code>light_requirement_level</code></td><td>enumeração</td><td>Categoria de luz, de Low a Direct Sun</td><td class="num">100%</td></tr>
+<tr><td><code>min_lux</code>, <code>max_lux</code></td><td>inteiro</td><td>Luz mínima para crescimento ativo e luz máxima antes de as folhas queimarem, em lux</td><td class="num">100%</td></tr>
+<tr><td><code>watering_frequency_days</code></td><td>inteiro</td><td>Intervalo de rega recomendado, em dias</td><td class="num">100%</td></tr>
+<tr><td><code>min_temp_celsius</code>, <code>max_temp_celsius</code></td><td>decimal</td><td>Faixa saudável de temperatura ambiente, em °C</td><td class="num">100%</td></tr>
+<tr><td><code>ideal_humidity_percent</code></td><td>inteiro</td><td>Umidade relativa alvo, em %</td><td class="num">100%</td></tr>
+<tr><td><code>is_toxic_to_dogs</code>, <code>is_toxic_to_cats</code></td><td>booleano</td><td>Tóxica ou segura; vazio quando a toxicidade é desconhecida</td><td class="num">63%</td></tr>
+<tr><td><code>toxicity_symptoms</code></td><td>texto</td><td>Sinais clínicos de ingestão listados pela ASPCA, quando determinados</td><td class="num">63%</td></tr>
+<tr><td><code>toxicity_status</code></td><td>enumeração</td><td>Origem da determinação: <code>aspca_verified</code>, <code>aspca_genus_inferred</code> ou <code>unknown</code></td><td class="num">100%</td></tr>
+<tr><td><code>care_confidence</code></td><td>enumeração</td><td>Como os valores de cuidados foram definidos: <code>high</code> (redigidos à mão), <code>medium</code> (normalizados por família) ou <code>low</code> (valor genérico padrão)</td><td class="num">100%</td></tr>
+<tr><td><code>native_range</code></td><td>texto</td><td>Distribuição ou localidade de estabelecimento, na medida do possível (GBIF)</td><td class="num">96%</td></tr>
+<tr><td><code>image_url</code></td><td>texto</td><td>Referência a uma imagem representativa com licença CC, não redistribuída</td><td class="num">99%</td></tr>
+<tr><td><code>image_commercial_safe</code></td><td>booleano</td><td>Se a licença da imagem referenciada permite uso comercial</td><td class="num">98%</td></tr>
+<tr><td><code>gbif_usage_key</code>, <code>gbif_source_url</code></td><td>inteiro, texto</td><td>Chave do backbone do GBIF e a página da espécie no GBIF com a qual o nome foi conferido</td><td class="num">100%</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>As métricas de cuidados são normalizadas por categoria, não são medições.</strong> Uma categoria de luz corresponde a uma faixa padrão de lux, e rega, temperatura e umidade vêm de normas por tipo de planta e por família. O indicador <code>care_confidence</code> classifica cada linha, então você pode ficar só com as redigidas à mão se o seu caso de uso exigir.</p>
+<p><strong>Na toxicidade, a segurança vem primeiro.</strong> No núcleo de cuidados atual, 124 plantas tiram seus indicadores da entrada da ASPCA para a espécie, 45 são marcadas como tóxicas porque a ASPCA lista membros tóxicos do gênero, e 101 são <code>unknown</code>. Uma inferência pelo gênero alerta demais de propósito, e <code>unknown</code> nunca significa segura.</p>
+<p><strong>As imagens são apenas referências.</strong> O conjunto de dados guarda a URL de uma imagem com sua licença, não a imagem. Só 28 referências de imagem são CC BY ou CC0; filtre por <code>image_commercial_safe</code> antes de qualquer exibição comercial.</p>
 </div>
 </div>
 </section>
@@ -742,7 +931,7 @@
 <tr><td translate="no"><span class="sci">Chlorophytum comosum</span></td><td translate="no">Spider Plant</td><td translate="no">Asparagaceae</td><td class="mono">1.000–4.000</td><td class="mono">7d</td><td><span class="tag tag-safe">Segura</span></td><td><span class="tag tag-safe">Segura</span></td><td class="mono" translate="no">aspca_verified</td></tr>
 <tr><td translate="no"><span class="sci">Nephrolepis exaltata</span></td><td translate="no">Boston Fern</td><td translate="no">Nephrolepidaceae</td><td class="mono">1.000–3.500</td><td class="mono">4d</td><td><span class="tag tag-safe">Segura</span></td><td><span class="tag tag-safe">Segura</span></td><td class="mono" translate="no">aspca_verified</td></tr>
 <tr><td translate="no"><span class="sci">Dracaena trifasciata</span></td><td translate="no">Snake Plant</td><td translate="no">Asparagaceae</td><td class="mono">250–5.000</td><td class="mono">14d</td><td><span class="tag tag-toxic">Tóxica</span></td><td><span class="tag tag-toxic">Tóxica</span></td><td class="mono" translate="no">aspca_verified</td></tr>
-<tr><td translate="no"><span class="sci">Alocasia zebrina</span></td><td translate="no">Zebra Alocasia</td><td translate="no">Araceae</td><td class="mono">2.000–6.000</td><td class="mono">5d</td><td><span class="tag tag-toxic">Tóxica</span></td><td><span class="tag tag-toxic">Tóxica</span></td><td class="mono" translate="no">genus_inferred</td></tr>
+<tr><td translate="no"><span class="sci">Alocasia zebrina</span></td><td translate="no">Zebra Alocasia</td><td translate="no">Araceae</td><td class="mono">2.000–6.000</td><td class="mono">5d</td><td><span class="tag tag-toxic">Tóxica</span></td><td><span class="tag tag-toxic">Tóxica</span></td><td class="mono" translate="no">aspca_genus_inferred</td></tr>
 <tr><td translate="no"><span class="sci">Peperomia prostrata</span></td><td translate="no">String of Turtles</td><td translate="no">Piperaceae</td><td class="mono">1.000–3.500</td><td class="mono">6d</td><td><span class="tag tag-unknown">—</span></td><td><span class="tag tag-unknown">—</span></td><td class="mono" translate="no">unknown</td></tr>
 <tr><td translate="no"><span class="sci">Kroenleinia grusonii</span></td><td translate="no">Golden Barrel Cactus</td><td translate="no">Cactaceae</td><td class="mono">6.000–18.000</td><td class="mono">21d</td><td><span class="tag tag-safe">Segura</span></td><td><span class="tag tag-safe">Segura</span></td><td class="mono" translate="no">aspca_verified</td></tr>
 <tr><td translate="no"><span class="sci">Spathiphyllum wallisii</span></td><td translate="no">Peace Lily</td><td translate="no">Araceae</td><td class="mono">500–1.500</td><td class="mono">7d</td><td><span class="tag tag-toxic">Tóxica</span></td><td><span class="tag tag-toxic">Tóxica</span></td><td class="mono" translate="no">aspca_verified</td></tr>
@@ -792,6 +981,31 @@
 <p style="text-align:center; margin-top:28px; font-family:'JetBrains Mono',monospace; font-size:0.78rem; color:var(--text-muted);">
         Precisa de consultas ao vivo? Nosso actor no Apify verifica qualquer nome científico no GBIF e nos dados de toxicidade para pets da ASPCA; as métricas de cuidados cobrem só as 100 plantas da amostra gratuita. <a href="https://apify.com/dataengineered/houseplant-care-toxicity-lookup" rel="noopener" style="color:var(--accent); text-decoration:underline; font-weight:600;" target="_blank">Execute no Apify →</a>
 </p>
+<div class="prose" style="max-width:760px; margin-left:auto; margin-right:auto;">
+<h3>O que o download contém</h3>
+<p>Um único arquivo ZIP com <code>floradb_core.sqlite</code> (todas as camadas em um banco de dados relacional), <code>floradb_core.sql</code> (um dump SQL portátil com instruções CREATE e INSERT), uma pasta <code>csv/</code> e uma pasta <code>json/</code> com um arquivo por tabela, um README e a licença comercial. Número de linhas na edição atual:</p>
+<div class="table-wrapper">
+<table class="data-table">
+<thead>
+<tr><th>Arquivo</th><th>Linhas</th><th>Conteúdo</th></tr>
+</thead>
+<tbody>
+<tr><td><code>plants.csv</code></td><td class="num">270</td><td>Plantas de interior curadas do núcleo de cuidados, com métricas de cuidados e indicadores de toxicidade</td></tr>
+<tr><td><code>plant_care_metrics.csv</code></td><td>uma por planta</td><td>Limiares de lux, intervalo de rega, temperatura e umidade</td></tr>
+<tr><td><code>taxonomy_verifications.csv</code></td><td>uma por planta</td><td>Correspondência no GBIF e nome aceito de cada espécie do núcleo de cuidados</td></tr>
+<tr><td><code>plant_families.csv</code></td><td class="num">54</td><td>Famílias botânicas do núcleo de cuidados</td></tr>
+<tr><td><code>aspca_toxicity.csv</code></td><td class="num">891</td><td>Entradas de toxicidade da ASPCA para cães, gatos e cavalos, com sinais clínicos, vinculadas ao GBIF</td></tr>
+<tr><td><code>species_enrichment.csv</code></td><td class="num">683</td><td>Nomes vernáculos, referências de imagem com licenças, área nativa</td></tr>
+<tr><td><code>species_index.csv</code></td><td class="num">20.000+</td><td>Índice taxonômico do GBIF: só nomes e famílias, sem dados de cuidados</td></tr>
+<tr><td><code>data_sources.csv</code></td><td>registro</td><td>Procedência: os endpoints de origem e os registros de data e hora por trás dos dados</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Última atualização dos dados:</strong> o snapshot de 2026-11-06 (edição 2026.11). Os nomes são conferidos novamente com o GBIF todo mês, e a lista da ASPCA foi coletada pela última vez em 2026-07-06. Uma compra sempre entrega a versão mensal mais recente.</p>
+<h3>Licença, pagamento e entrega</h3>
+<p>O snapshot custa $49, em pagamento único com cartão pelo Stripe, sem assinatura. O download começa logo após o pagamento, e a página de download continua válida para novos downloads. Pela FloraDB Commercial License, uma organização pode usar os dados internamente e integrá-los a seus próprios aplicativos, produtos e serviços, inclusive comerciais; não pode revender nem redistribuir o conjunto de dados como produto de dados independente. Dê crédito ao GBIF e à ASPCA onde mostrar os dados deles. A amostra gratuita e a documentação do repositório público têm licença CC BY-NC 4.0.</p>
+<p>Os dados de toxicidade são informativos, não orientação veterinária. Nenhum veterinário revisou as correspondências do FloraDB nem suas inferências pelo gênero.</p>
+</div>
 </div>
 </section>
 <script>
@@ -821,7 +1035,7 @@
 <div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
 <h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">Como as necessidades de luz e rega são quantificadas no FloraDB?</h4>
 <p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
-            Em vez de rótulos subjetivos como <code>"medium light"</code> ou <code>"water when dry"</code>, o FloraDB fornece faixas quantitativas exatas: necessidades mínima e máxima de luz em lux (ex.: 1.500 a 5.000 lux para <em translate="no">Monstera deliciosa</em>) e intervalos de frequência de rega em dias com base em perfis climáticos internos padrão.
+            Em vez de rótulos subjetivos como "luz média" ou "regar quando estiver seco", o FloraDB traz faixas numéricas: luz mínima e máxima em lux (por exemplo, de 1.500 a 5.000 lux para <em translate="no">Monstera deliciosa</em>) e um intervalo de rega em dias, com base em perfis climáticos padrão de ambientes internos. São valores normalizados por categoria, não medições por planta.
           </p>
 </div>
 <div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
@@ -831,9 +1045,33 @@
           </p>
 </div>
 <div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
-<h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">Quais formatos de banco de dados e exportações estão incluídos no snapshot do FloraDB?</h4>
+<h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">Quais arquivos e formatos o snapshot do FloraDB inclui?</h4>
 <p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
-            O snapshot do FloraDB para download inclui um arquivo de banco de dados SQLite relacional normalizado (<code>.db</code>) junto com exportações limpas em CSV e JSON (<code>floradb_sample.csv</code>), prontas para importação direta em Python pandas, R, pipelines SQL ou aplicações web modernas.
+            O snapshot pago é um único arquivo ZIP: um banco de dados SQLite relacional (<code>floradb_core.sqlite</code>), um dump SQL portátil (<code>floradb_core.sql</code>) e cada tabela em CSV e em JSON, além de um README e da licença comercial. Ele carrega diretamente em Python pandas, R, pipelines SQL ou aplicações web. A amostra gratuita é um único arquivo CSV, <code>floradb_sample.csv</code>.
+          </p>
+</div>
+<div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
+<h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">O que a amostra gratuita contém e como ela difere do snapshot completo?</h4>
+<p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            A amostra gratuita, <code>floradb_sample.csv</code>, contém 100 plantas de 28 famílias com as mesmas colunas do núcleo de cuidados, sob CC BY-NC 4.0 (uso não comercial). Ela mistura de propósito toxicidade em nível de espécie, inferida do gênero e <code>unknown</code>, para que você veja como os indicadores funcionam. O snapshot completo tem todas as 270 plantas do núcleo de cuidados em 54 famílias, além da camada de toxicidade da ASPCA com 891 registros, do índice taxonômico de 20.000+ espécies e de 683 espécies enriquecidas, em SQLite, CSV e JSON.
+          </p>
+</div>
+<div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
+<h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">Posso usar o FloraDB em um aplicativo comercial?</h4>
+<p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            Sim, com o snapshot pago. A licença permite que uma organização use os dados internamente e os integre a seus próprios aplicativos, produtos e serviços, inclusive comerciais, desde que o conjunto de dados em si não seja revendido nem redistribuído como produto de dados independente. Cite o GBIF onde você mostrar a taxonomia e dê crédito à ASPCA onde mostrar a toxicidade. As referências de imagem têm licenças próprias: só as linhas com <code>image_commercial_safe = 1</code> estão liberadas para uso comercial. A amostra gratuita tem licença CC BY-NC 4.0, apenas para uso não comercial.
+          </p>
+</div>
+<div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
+<h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">Com que frequência o FloraDB é atualizado?</h4>
+<p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            Todo mês. Cada execução mensal confere novamente com o GBIF todos os nomes do núcleo de cuidados, completa o enriquecimento de espécies e reconstrói o snapshot; a camada de toxicidade da ASPCA é coletada de novo mais ou menos uma vez por trimestre. Uma compra entrega a versão mensal mais recente. Os dados atuais são do snapshot de 2026-11-06 (edição 2026.11); a lista da ASPCA foi coletada pela última vez em 2026-07-06.
+          </p>
+</div>
+<div style="border-left: 3px solid var(--accent); padding-left: 20px; background: var(--bg-paper); padding: 20px; border-radius: 4px; border: 1px solid var(--rule-color); border-left: 3px solid var(--accent);">
+<h4 class="serif" style="font-size: 1.15rem; font-weight: 700; color: var(--text-ink);">Os valores de cuidados são medidos para cada planta?</h4>
+<p style="margin-top: 8px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+            Não. São uma normalização de referências hortícolas padrão, não leituras de instrumentos: uma categoria de luz corresponde a uma faixa fixa de lux, e rega, temperatura e umidade vêm de perfis por tipo de planta e por família. A coluna <code>care_confidence</code> indica como cada linha foi definida: 69 plantas são redigidas à mão (high), 137 são normalizadas por família (medium) e 64 usam um valor genérico padrão (low).
           </p>
 </div>
 </div>

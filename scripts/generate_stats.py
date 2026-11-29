@@ -32,6 +32,7 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from stats_common import (Site, esc, n, pct, data, svg_hbar, figure, table, section, toc, tiles,  # noqa: E402
                           article_ld, COPY_JS, STATS_CSS, write_outputs)
+from seo_common import fit_title, fit_desc  # noqa: E402
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 OUT_DIR = BASE_DIR / "stats"
@@ -303,9 +304,9 @@ def build_page(s, charts):
                     ("method", "Method, reuse and citation")])
     tile_html = tiles([("Care-core plants", n(s["plants"])), ("With ASPCA determination", n(s["tox_known"])), ("ASPCA index entries", n(s["aspca_entries"])),
                        ("Families", n(s["families"])), ("Species index", n(s["species_index"])), ("Snapshot", snap)])
-    title_tag = f"Houseplant Statistics {snap[:4]} — Pet Toxicity, Light, Watering, Families | FloraDB"
-    desc = (f"Houseplants in numbers: {s['tox_toxic_pct']}% of {n(s['tox_known'])} determined care-core plants are toxic to cats or dogs (ASPCA), "
-            f"{s['aspca_either_pct']}% of the ASPCA index; light and watering distributions, families with the most plants, care medians. Free to cite and embed.")
+    title_tag = fit_title(f"Houseplant Statistics {snap[:4]}", ["Pet Toxicity, Light, Watering", "Pet Toxicity & Care"], "FloraDB")
+    desc = fit_desc(f"{s['tox_toxic_pct']}% of {n(s['tox_known'])} determined care-core houseplants are toxic to cats or dogs (ASPCA); "
+                    f"light, watering, family and care statistics. Free to cite and embed.")
     ld = article_ld(site, "Houseplants in numbers: statistics from the FloraDB care core and the ASPCA index", desc, FIRST_PUBLISHED,
                     f"{site.base_url}/og-image.png", ["houseplants", "pet toxicity", "ASPCA", "plant care", "GBIF"])
 

@@ -1,15 +1,45 @@
 {
+ "005f00bec0e98c04": {
+  "src": "What FloraDB is",
+  "t": "Qué es FloraDB",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "009446cc7552cb02": {
   "src": "Paper Mode",
   "t": "Modo papel",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "00ba094e48989721": {
+  "src": "What it holds",
+  "t": "Qué contiene",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "01260d7db3461b9d": {
+  "src": "The free sample, floradb_sample.csv, holds {0} plants from {1} families with the same columns as the care core, under CC BY-NC {2} (non-commercial use). It deliberately mixes species-level, genus-inferred and {3} toxicity so you can see how the flags work. The full snapshot has all {4} care-core plants in {5} families, plus the {6}-record ASPCA toxicity layer, the {7} species taxonomic index and {8} enriched species, as SQLite, CSV and JSON.",
+  "t": "La muestra gratuita, floradb_sample.csv, contiene {0} plantas de {1} familias con las mismas columnas que el núcleo de cuidados, bajo CC BY-NC {2} (uso no comercial). Mezcla a propósito toxicidad a nivel de especie, inferida del género y {3}, para que veas cómo funcionan los indicadores. El snapshot completo tiene las {4} plantas del núcleo de cuidados en {5} familias, además de la capa de toxicidad de la ASPCA con {6} registros, el índice taxonómico de {7} especies y {8} especies enriquecidas, en SQLite, CSV y JSON.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "0243f35710827fcd": {
+  "src": "The paid snapshot is one ZIP file: a relational SQLite database ({0}), a portable SQL dump ({1}), and every table as both CSV and JSON, plus a README and the commercial licence. It loads directly into Python pandas, R, SQL pipelines or web applications. The free sample is a single CSV file, {2}.",
+  "t": "El snapshot de pago es un único archivo ZIP: una base de datos SQLite relacional ({0}), un volcado SQL portable ({1}) y cada tabla en CSV y en JSON, además de un README y la licencia comercial. Se carga directamente en Python pandas, R, pipelines SQL o aplicaciones web. La muestra gratuita es un único archivo CSV, {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "02bd4fc96f44c4cd": {
   "src": "Dataset Question / Sample Inquiry",
   "t": "Pregunta sobre el conjunto de datos / solicitud de muestra",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "02ef6bc09b7725be": {
+  "src": "Houseplant Statistics {0} — Pet Toxicity &amp; Care | FloraDB",
+  "t": "Estadísticas de plantas {0}: toxicidad y cuidados | FloraDB",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "030b3fef8a5b54d1": {
   "src": "Houseplants in numbers — FloraDB statistics {0}",
@@ -137,6 +167,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "0c5ba882eee23ee6": {
+  "src": "Who it is for",
+  "t": "Para quién es",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0d12495e35159dc3": {
   "src": "Ideal Ambient Humidity",
   "t": "Humedad ambiental ideal",
@@ -172,6 +208,12 @@
   "t": "Conjunto de datos curado de {0} plantas de interior con métricas cuantitativas de cuidado —umbrales de luz (lux), intervalos de riego en días, rangos de temperatura y humedad— vinculadas a la toxicidad para perros y gatos de la ASPCA y a nombres cotejados con el GBIF Taxonomic Backbone. Incluye una capa de toxicidad de la ASPCA con {1} registros y un índice taxonómico de {2} especies. Cada registro incluye una URL de origen para volver a verificarlo.",
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
+ },
+ "1178cafbd64bbbfa": {
+  "src": "integer",
+  "t": "entero",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "11940c954fc35326": {
   "src": "{0} ({1}) is a houseplant in the {2} family.",
@@ -227,6 +269,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "14a7b21db802b4eb": {
+  "src": "What files and formats are in the FloraDB snapshot?",
+  "t": "¿Qué archivos y formatos incluye el snapshot de FloraDB?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1569c6b2c5b1c13b": {
   "src": "❋ Message dispatched",
   "t": "❋ Mensaje enviado",
@@ -244,6 +292,12 @@
   "t": "Especímenes en la muestra",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "1851d7c87e7e1dc1": {
+  "src": "Maximum tolerated light before leaf scorch, in Lux",
+  "t": "Luz máxima tolerada antes de que las hojas se quemen, en lux",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "1858334f101bb958": {
   "src": "Specimens Toxic to Pets ({0} unverified)",
@@ -281,6 +335,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "1f706204688aca9f": {
+  "src": "Toxic or safe; blank when the toxicity is unknown",
+  "t": "Tóxica o segura; vacío cuando la toxicidad es desconocida",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1fa942f6f4c35e67": {
   "src": "It is a medium-light species that thrives between {0} and {1} lux.",
   "t": "Es una especie de luz media que prospera entre {0} y {1} lux.",
@@ -292,6 +352,12 @@
   "t": "Estadísticas",
   "by": "claude-fable-5-1",
   "at": "2026-09-18"
+ },
+ "20f13bbc66e7b3d8": {
+  "src": "Maximum healthy ambient temperature",
+  "t": "Temperatura ambiente máxima saludable",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "230b7757ef81efcd": {
   "src": "Paste the snippet into your post. It links the chart back to this page, which is the only attribution we ask for.",
@@ -347,11 +413,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "2a8a48356ab91692": {
+  "src": "Origin of the toxicity determination: ASPCA species entry, genus inference, or {0}",
+  "t": "Origen de la determinación de toxicidad: entrada de la ASPCA para la especie, inferencia por género o {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2ab169453a9ffead": {
   "src": "<0>{1} of {2} plants ({3})</0> are on a {4}-day watering interval; the median interval is {5} days and the range {6} to {7} days. {8} plants ({9}) go {10} days or longer between waterings, {11} of them direct-sun plants.",
   "t": "<0>{1} de {2} plantas ({3})</0> tienen un intervalo de riego de {4} días; el intervalo mediano es de {5} días y el rango va de {6} a {7} días. {8} plantas ({9}) pasan {10} días o más entre riegos; {11} de ellas son plantas de sol directo.",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
+ },
+ "2c3cafa4db3f3e1e": {
+  "src": "File",
+  "t": "Archivo",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2c9dc626d80cff88": {
   "src": "Which plant families the houseplants come from",
@@ -401,6 +479,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "2f88f65a61682caa": {
+  "src": "integer, string",
+  "t": "entero, cadena",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2fdf8e576e4719c7": {
+  "src": "<0>Toxicity is safety-first.</0> In the current care core, {1} plants take their flags from the ASPCA entry for their species, {2} are flagged toxic because the ASPCA lists toxic members of their genus, and {3} are {4}. A genus-level inference over-warns on purpose, and {5} never means safe.",
+  "t": "<0>La toxicidad prioriza la seguridad.</0> En el núcleo de cuidados actual, {1} plantas toman sus indicadores de la entrada de la ASPCA para su especie, {2} se marcan como tóxicas porque la ASPCA lista miembros tóxicos de su género y {3} son {4}. Una inferencia por género advierte de más a propósito, y {5} nunca significa segura.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "30731f3a2867046f": {
   "src": "{0} plant profiles",
   "t": "{0} fichas de plantas",
@@ -437,6 +527,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "3304cb0a98d71a4a": {
+  "src": "<0>Data engineers, analysts and ML teams</0> building corpora, retrieval indexes or models over houseplant care and botany, who need accepted names, stable ids and a provenance trail.",
+  "t": "<0>Ingenieros de datos, analistas y equipos de ML</0> que crean corpus, índices de recuperación o modelos sobre cuidado de plantas de interior y botánica, y que necesitan nombres aceptados, identificadores estables y un rastro de procedencia.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "34547c12d5a58796": {
   "src": "every <0>{1}</0> days",
   "t": "cada <0>{1}</0> días",
@@ -448,6 +544,24 @@
   "t": "Volver al inicio",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "37307a391f3b5b6d": {
+  "src": "Around the care core sit three wider layers: {0} ASPCA toxicity records with clinical signs, {1} enriched species with vernacular names, native range and image references, and a taxonomic index of {2} species. The index holds names and families only, with no care data, so it widens name lookups without pretending to know how to grow those plants.",
+  "t": "Alrededor del núcleo de cuidados hay tres capas más amplias: {0} registros de toxicidad de la ASPCA con signos clínicos, {1} especies enriquecidas con nombres vernáculos, área nativa y referencias de imagen, y un índice taxonómico de {2} especies. El índice solo contiene nombres y familias, sin datos de cuidados, así que amplía las búsquedas por nombre sin fingir que sabe cómo cultivar esas plantas.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3764146d5a676be8": {
+  "src": "The free sample's CSV uses the columns below. The full dataset carries the same fields across its relational tables, in SQLite, CSV and JSON; there the two Lux columns are named {0} and {1}. The table shows the main columns and the share of the {2} care-core plants that have a value; the <3>data dictionary</3> documents all {4}.",
+  "t": "El CSV de la muestra gratuita usa las columnas de abajo. El conjunto de datos completo tiene los mismos campos repartidos en sus tablas relacionales, en SQLite, CSV y JSON; allí las dos columnas de lux se llaman {0} y {1}. La tabla muestra las columnas principales y la proporción de las {2} plantas del núcleo de cuidados que tienen un valor; el <3>diccionario de datos</3> documenta las {4}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "37783fa4f74d2e08": {
+  "src": "GBIF backbone usage key",
+  "t": "Clave de uso del backbone de GBIF",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "37d83b9dd135025b": {
   "src": "↓ Browse Specimens",
@@ -497,6 +611,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "3a438ecc71d3f50f": {
+  "src": "gbif_usage_key",
+  "t": "gbif_usage_key",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3b4358a79a07b053": {
   "src": "ASPCA pet-toxicity data has not been verified for this species; treat it as unknown.",
   "t": "Los datos de toxicidad para mascotas de la ASPCA no se han verificado para esta especie; considérala desconocida.",
@@ -515,6 +635,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "3c6f57ba93ff3760": {
+  "src": "Instead of subjective labels like \"medium light\" or \"water when dry\", FloraDB gives numeric ranges: minimum and maximum light in Lux (e.g., {0} to {1} Lux for {2}) and a watering interval in days, based on standard indoor climate profiles. They are category-normalized values, not per-plant measurements.",
+  "t": "En lugar de etiquetas subjetivas como \"luz media\" o \"regar cuando esté seco\", FloraDB da rangos numéricos: luz mínima y máxima en lux (p. ej., de {0} a {1} lux para {2}) y un intervalo de riego en días, basados en perfiles climáticos estándar de interior. Son valores normalizados por categoría, no mediciones por planta.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3cd15a6245d7a184": {
   "src": "Every {0} Days",
   "t": "Cada {0} días",
@@ -526,6 +652,12 @@
   "t": "ESPÉCIMEN {0}",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3deb7456519697ec": {
+  "src": "Type",
+  "t": "Tipo",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "3df47e767cd01697": {
   "src": "Entries with a verdict",
@@ -550,6 +682,12 @@
   "t": "— misma banda de luz: sol directo",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3f273a20374ccf5b": {
+  "src": "watering_frequency_days",
+  "t": "watering_frequency_days",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "3f9f33814199e1a9": {
   "src": "Family per plant is the GBIF backbone family of the accepted name, re-checked against GBIF on each monthly refresh. The toxicity columns use the same ASPCA determination as the headline section; plants without one count in the family total but not in the toxic column.",
@@ -580,6 +718,12 @@
   "t": "<0>Lámina V</0> · Preguntas frecuentes",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "411448a1ec870e30": {
+  "src": "Provenance: the source endpoints and timestamps behind the records",
+  "t": "Procedencia: los endpoints de origen y las marcas de tiempo detrás de los registros",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "41bd875a15760cdb": {
   "src": "Specimen Explorer",
@@ -659,11 +803,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "479ab2f01de46b1d": {
+  "src": "is_toxic_to_cats",
+  "t": "is_toxic_to_cats",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "485786017dbe154a": {
   "src": "Climate",
   "t": "Clima",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "48647474b89fa8f5": {
+  "src": "boolean",
+  "t": "booleano",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4ada33a6dc67ed54": {
   "src": "{0} of {1} members toxic to pets ({2} inferred from the ASPCA listing for the genus), {3} unverified.",
@@ -676,6 +832,12 @@
   "t": "{0} ({1}): registro botánico de cuidados y toxicidad para mascotas",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "4beb593c280fe6b9": {
+  "src": "Yes, with the paid snapshot. Its licence lets one organization use the data internally and build it into its own applications, products and services, including commercial ones, as long as the dataset itself is not resold or redistributed as a standalone data product. Cite GBIF where you show the taxonomy and credit the ASPCA where you show toxicity. Image references carry their own licences: only rows with {0} are cleared for commercial use. The free sample is licensed CC BY-NC {1}, for non-commercial use only.",
+  "t": "Sí, con el snapshot de pago. Su licencia permite que una organización use los datos internamente y los integre en sus propias aplicaciones, productos y servicios, incluidos los comerciales, siempre que el conjunto de datos en sí no se revenda ni se redistribuya como producto de datos independiente. Cita a GBIF donde muestres la taxonomía y da crédito a la ASPCA donde muestres la toxicidad. Las referencias de imagen tienen sus propias licencias: solo las filas con {0} están autorizadas para uso comercial. La muestra gratuita tiene licencia CC BY-NC {1}, solo para uso no comercial.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4c2a640744abec29": {
   "src": "{0} ({1}) — care guide | FloraDB",
@@ -749,6 +911,24 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "52a5425f36592b85": {
+  "src": "Primary English common name",
+  "t": "Nombre común principal en inglés",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "52d0b35277ee4b2b": {
+  "src": "Rows",
+  "t": "Filas",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "53b14bd73952edcc": {
+  "src": "Licence, payment and delivery",
+  "t": "Licencia, pago y entrega",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "53d4c9120b9c9d8a": {
   "src": "{0} ({1}) needs {2} lux light, watering every {3} days, is non-toxic to pets. Part of the {4} family…",
   "t": "{0} ({1}) necesita {2} lux de luz, riego cada {3} días y no es tóxica para mascotas. De la familia {4}…",
@@ -766,6 +946,12 @@
   "t": "{0} ({1}) necesita {2} lux de luz, riego cada {3} días y es tóxica para gatos y perros. De…",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "54ea40cd004533ad": {
+  "src": "Curated care-core houseplants with care metrics and toxicity flags",
+  "t": "Plantas de interior curadas del núcleo de cuidados, con métricas de cuidado e indicadores de toxicidad",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5536858f83886c5b": {
   "src": "Related plants and families",
@@ -791,11 +977,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "574e3f9b73efaf1f": {
+  "src": "Toxic to dogs, blank when the toxicity is {0}",
+  "t": "Tóxica para perros; vacío cuando la toxicidad es {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "57643c72d3c9c532": {
   "src": "{0} — care &amp; pet toxicity | FloraDB",
   "t": "{0} — cuidados y toxicidad para mascotas | FloraDB",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "589b659b389d4bb5": {
+  "src": "<0>\"Is this plant safe for my cat?\" features</0> backed by ASPCA determinations, where an unknown plant stays unknown.",
+  "t": "<0>Funciones del tipo \"¿Es esta planta segura para mi gato?\"</0> respaldadas por determinaciones de la ASPCA, donde una planta desconocida sigue siendo desconocida.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "58f71b18efda8ed3": {
   "src": "ASPCA Pet Toxicity Determination",
@@ -815,17 +1013,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5959c96ed4c35aaf": {
+  "src": "scientific_name",
+  "t": "scientific_name",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "59812174d3237680": {
   "src": "It is a low-light species that thrives between {0} and {1} lux.",
   "t": "Es una especie de luz baja que prospera entre {0} y {1} lux.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "599253993bd8b80e": {
+  "src": "The free sample, {0}, holds {1} plants from {2} families with the same columns as the care core, under CC BY-NC {3} (non-commercial use). It deliberately mixes species-level, genus-inferred and {4} toxicity so you can see how the flags work. The full snapshot has all {5} care-core plants in {6} families, plus the {7}-record ASPCA toxicity layer, the {8} species taxonomic index and {9} enriched species, as SQLite, CSV and JSON.",
+  "t": "La muestra gratuita, {0}, contiene {1} plantas de {2} familias con las mismas columnas que el núcleo de cuidados, bajo CC BY-NC {3} (uso no comercial). Mezcla a propósito toxicidad a nivel de especie, inferida del género y {4}, para que veas cómo funcionan los indicadores. El snapshot completo tiene las {5} plantas del núcleo de cuidados en {6} familias, además de la capa de toxicidad de la ASPCA con {7} registros, el índice taxonómico de {8} especies y {9} especies enriquecidas, en SQLite, CSV y JSON.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "59bd44ae1c9b3bdf": {
   "src": "A light category maps to a standard <0>Lux band</0>; watering, temperature, and humidity come from plant-type norms. A {1} flag grades every row honestly.",
   "t": "Cada categoría de luz se corresponde con una <0>banda de lux</0> estándar; el riego, la temperatura y la humedad proceden de normas por tipo de planta. Un indicador {1} califica cada fila con honestidad.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "5a0379edf8f3dc00": {
+  "src": "min_temp_celsius",
+  "t": "min_temp_celsius",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5a5dcca1304b27e7": {
   "src": "— toxic to pets (genus-level inference)",
@@ -923,6 +1139,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "61624c0975a5e8ea": {
+  "src": "What is in the free sample, and how does it differ from the full snapshot?",
+  "t": "¿Qué contiene la muestra gratuita y en qué se diferencia del snapshot completo?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "6190db10926e439e": {
   "src": "top {0} of {1} families",
   "t": "las {0} primeras de {1} familias",
@@ -947,6 +1169,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "6288c0bd990bdd16": {
+  "src": "<0>IoT smart planters</0> that need Lux targets and watering intervals as machine values, for example to compare a light sensor reading with {1} and {2}.",
+  "t": "<0>Maceteros inteligentes IoT</0> que necesitan objetivos de lux e intervalos de riego como valores legibles por máquina, por ejemplo para comparar la lectura de un sensor de luz con {1} y {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "62fd473b0d57e84d": {
   "src": "Filter by name, family, or safety (e.g. Fern, {0}, cat-safe)...",
   "t": "Filtra por nombre, familia o seguridad (p. ej., helecho, {0}, segura para gatos)...",
@@ -965,11 +1193,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "65ba00e95e60fb89": {
+  "src": "Column",
+  "t": "Columna",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "6853762b013d8f2c": {
   "src": "All botanical families",
   "t": "Todas las familias botánicas",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "685e80366130387c": {
+  "src": "float",
+  "t": "decimal",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "695740fefe73bf43": {
   "src": "Page not found — FloraDB",
@@ -989,6 +1229,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "6afb0594c66361cb": {
+  "src": "one per plant",
+  "t": "una por planta",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "6b21fb791ac05170": {
   "src": "About",
   "t": "Acerca de",
@@ -1000,6 +1246,12 @@
   "t": "Con determinación",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
+ },
+ "6c1541ab2b1881bc": {
+  "src": "min_lux",
+  "t": "min_lux",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "6fbdaa0fa4537961": {
   "src": "⚠️ TOXICITY NOT VERIFIED",
@@ -1067,6 +1319,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "74acbd64f7628a09": {
+  "src": "Botanical families of the care core",
+  "t": "Familias botánicas del núcleo de cuidados",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7735e2e0bff50ea9": {
   "src": "Houseplant care metrics normalized to Lux and watering-day intervals, joined to ASPCA pet toxicity and the GBIF taxonomic backbone, with a source URL on every record.",
   "t": "Métricas de cuidado de plantas de interior normalizadas a lux e intervalos de riego en días, vinculadas a la toxicidad para mascotas de la ASPCA y al GBIF Taxonomic Backbone, con una URL de origen en cada registro.",
@@ -1079,11 +1337,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "781edb296d90d08e": {
+  "src": "Best-effort distribution or establishment locality (GBIF)",
+  "t": "Distribución o localidad de establecimiento, en la medida de lo posible (GBIF)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "78513a1cae5f6105": {
+  "src": "Widely used horticultural or trade synonym, where it differs",
+  "t": "Sinónimo hortícola o comercial muy usado, cuando difiere",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "78f9df08aea6f1b1": {
   "src": "Temperature Envelope",
   "t": "Rango de temperatura",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "7a34564574eae56a": {
+  "src": "GBIF-accepted canonical Latin binomial",
+  "t": "Binomio latino canónico aceptado por GBIF",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7b041742eaf57aa1": {
   "src": "Toxicity data is informational, not veterinary advice. If a pet ingests a plant, contact a vet or ASPCA Animal Poison Control.",
@@ -1091,17 +1367,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7b47e490968e1026": {
+  "src": "How the care values were set: hand-authored, family-normalized or generic default",
+  "t": "Cómo se fijaron los valores de cuidado: redactados a mano, normalizados por familia o valor genérico por defecto",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7b732d1599a5a0e6": {
   "src": "FloraDB Featured Houseplants Sample",
   "t": "Muestra de plantas de interior destacadas de FloraDB",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7baf19d7fa2eb8e8": {
+  "src": "Vernacular names, image references with licences, native range",
+  "t": "Nombres vernáculos, referencias de imagen con licencias, área nativa",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7d2fe24762ee896a": {
   "src": "🟢 Pet Safe",
   "t": "🟢 Segura para mascotas",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "7d94fd77c7e83fe0": {
+  "src": "FloraDB is a houseplant reference dataset for software. Each of its {0} care-core plants is one record that joins three things: a scientific name checked against the GBIF Taxonomic Backbone, care targets expressed as numbers (Lux, days, °C, % humidity), and a dog and cat toxicity determination taken from the ASPCA Animal Poison Control lists. Every plant carries all of the care metrics. Toxicity is determined for {1} of them; the rest are marked {2} instead of being filled with a guess.",
+  "t": "FloraDB es un conjunto de datos de referencia sobre plantas de interior pensado para software. Cada una de sus {0} plantas del núcleo de cuidados es un registro que reúne tres cosas: un nombre científico cotejado con el GBIF Taxonomic Backbone, objetivos de cuidado expresados en números (lux, días, °C, % de humedad) y una determinación de toxicidad para perros y gatos tomada de las listas del ASPCA Animal Poison Control. Todas las plantas tienen todas las métricas de cuidado. La toxicidad está determinada para el {1} de ellas; el resto se marca como {2} en lugar de rellenarse con una suposición.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7de90a65241a6cdb": {
   "src": "Common",
@@ -1127,6 +1421,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "80ddef0f4e4b2a60": {
+  "src": "Lux thresholds, watering interval, temperature and humidity",
+  "t": "Umbrales de lux, intervalo de riego, temperatura y humedad",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "80e13549b47a4dfc": {
+  "src": "Coverage",
+  "t": "Cobertura",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "810c896db5b91d53": {
   "src": "Every plant with its lux band, watering interval, temperature and humidity targets, ASPCA verdict and clinical signs, GBIF key and source URL, as SQLite, CSV and JSON.",
   "t": "Cada planta con su banda de lux, intervalo de riego, objetivos de temperatura y humedad, veredicto de la ASPCA y signos clínicos, clave GBIF y URL de origen, en SQLite, CSV y JSON.",
@@ -1138,6 +1444,12 @@
   "t": "Estadísticas de plantas de interior {0} — toxicidad para mascotas, luz, riego, familias | FloraDB",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
+ },
+ "81a014175efe1b8c": {
+  "src": "Clinical ingestion signs listed by the ASPCA, where determined",
+  "t": "Signos clínicos de ingestión listados por la ASPCA, donde se han determinado",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "82ebe2acfa338045": {
   "src": "{0} ({1}) needs {2} lux light, watering every {3} days, is toxic to both cats and dogs. Part of the {4}…",
@@ -1163,6 +1475,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "839252fd09e8b93f": {
+  "src": "Can I use FloraDB in a commercial app?",
+  "t": "¿Puedo usar FloraDB en una aplicación comercial?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "83f3dbc5b3527803": {
   "src": "Dogs",
   "t": "Perros",
@@ -1175,11 +1493,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "850bf1071c5e3d8c": {
+  "src": "ledger",
+  "t": "registro",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "851fdac8bd50196d": {
   "src": "Scientific name",
   "t": "Nombre científico",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "85cd88088ac45156": {
+  "src": "Minimum light for active growth and maximum light before leaf scorch, in Lux",
+  "t": "Luz mínima para el crecimiento activo y luz máxima antes de que las hojas se quemen, en lux",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "86514acba273d6c9": {
   "src": "Toxic to cats or dogs",
@@ -1277,6 +1607,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "8e52a174f943fe14": {
+  "src": "How the care values were set: {0} (hand-authored), {1} (family-normalized) or {2} (generic default)",
+  "t": "Cómo se fijaron los valores de cuidado: {0} (redactados a mano), {1} (normalizados por familia) o {2} (valor genérico por defecto)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "8e7d312a6fad58e7": {
   "src": "Houseplant care and pet-toxicity dataset provider.",
   "t": "Proveedor de conjuntos de datos de cuidado de plantas de interior y toxicidad para mascotas.",
@@ -1355,6 +1691,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "93464e445b21e37c": {
+  "src": "A curated dataset of {0} houseplants across {1} botanical families with quantitative care metrics — light (Lux) thresholds, watering-day intervals, temperature and humidity ranges — joined to ASPCA dog/cat toxicity and to names checked against the GBIF backbone. The paid snapshot adds an {2}-record ASPCA toxicity layer, a {3} species taxonomic index and {4} enriched species, as SQLite, CSV and JSON. Toxicity is taken from the ASPCA entry for the species, inferred from the ASPCA listing for the genus, or left {5}: never guessed safe. A free {6}-plant CSV sample is available.",
+  "t": "Un conjunto de datos curado de {0} plantas de interior de {1} familias botánicas con métricas de cuidado cuantitativas (umbrales de luz en lux, intervalos de riego en días, rangos de temperatura y humedad), vinculadas a la toxicidad para perros y gatos de la ASPCA y a nombres cotejados con el backbone de GBIF. El snapshot de pago añade una capa de toxicidad de la ASPCA con {2} registros, un índice taxonómico de {3} especies y {4} especies enriquecidas, en SQLite, CSV y JSON. La toxicidad se toma de la entrada de la ASPCA para la especie, se infiere del listado de la ASPCA para el género o se deja como {5}: nunca se supone segura. Hay disponible una muestra gratuita en CSV de {6} plantas.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "9409899da806b355": {
   "src": "FloraDB Houseplant Care DataCatalog",
   "t": "DataCatalog de cuidado de plantas de interior FloraDB",
@@ -1379,6 +1721,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "9539ec3a8e1f392b": {
+  "src": "One ZIP file with {0} (every layer in one relational database), {1} (a portable SQL dump with CREATE and INSERT statements), a {2} and a {3} folder with one file per table, a README and the commercial licence. Row counts in the current edition:",
+  "t": "Un único archivo ZIP con {0} (todas las capas en una base de datos relacional), {1} (un volcado SQL portable con sentencias CREATE e INSERT), una carpeta {2} y otra {3} con un archivo por tabla, un README y la licencia comercial. Número de filas en la edición actual:",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "95408c9a1076f8c3": {
   "src": "Care requirements: medians and ranges",
   "t": "Requisitos de cuidados: medianas y rangos",
@@ -1402,6 +1750,18 @@
   "t": "Proporción de plantas con determinación",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
+ },
+ "987704a542b616f9": {
+  "src": "Minimum light for active growth, in Lux",
+  "t": "Luz mínima para el crecimiento activo, en lux",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "98bafe060108edb5": {
+  "src": "ASPCA toxicity entries for dogs, cats and horses, with clinical signs, linked to GBIF",
+  "t": "Entradas de toxicidad de la ASPCA para perros, gatos y caballos, con signos clínicos, vinculadas a GBIF",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "98ff2266ec1655db": {
   "src": "Your message went to {0}. We usually respond within {1} business hours.",
@@ -1445,6 +1805,18 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "9cea28372d723563": {
+  "src": "Yes, with the paid snapshot. Its licence lets one organization use the data internally and build it into its own applications, products and services, including commercial ones, as long as the dataset itself is not resold or redistributed as a standalone data product. Cite GBIF where you show the taxonomy and credit the ASPCA where you show toxicity. Image references carry their own licences: only rows with image_commercial_safe = {0} are cleared for commercial use. The free sample is licensed CC BY-NC {1}, for non-commercial use only.",
+  "t": "Sí, con el snapshot de pago. Su licencia permite que una organización use los datos internamente y los integre en sus propias aplicaciones, productos y servicios, incluidos los comerciales, siempre que el conjunto de datos en sí no se revenda ni se redistribuya como producto de datos independiente. Cita a GBIF donde muestres la taxonomía y da crédito a la ASPCA donde muestres la toxicidad. Las referencias de imagen tienen sus propias licencias: solo las filas con image_commercial_safe = {0} están autorizadas para uso comercial. La muestra gratuita tiene licencia CC BY-NC {1}, solo para uso no comercial.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9d7de19e917e9de1": {
+  "src": "The paid snapshot is one ZIP file: a relational SQLite database (floradb_core.sqlite), a portable SQL dump (floradb_core.sql), and every table as both CSV and JSON, plus a README and the commercial licence. It loads directly into Python pandas, R, SQL pipelines or web applications. The free sample is a single CSV file, floradb_sample.csv.",
+  "t": "El snapshot de pago es un único archivo ZIP: una base de datos SQLite relacional (floradb_core.sqlite), un volcado SQL portable (floradb_core.sql) y cada tabla en CSV y en JSON, además de un README y la licencia comercial. Se carga directamente en Python pandas, R, pipelines SQL o aplicaciones web. La muestra gratuita es un único archivo CSV, floradb_sample.csv.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "9e0df5f0efa36151": {
   "src": "Every houseplant profile in the FloraDB free sample, each with light, water and humidity requirements plus its pet-toxicity status.",
   "t": "Todas las fichas de plantas de interior de la muestra gratuita de FloraDB, cada una con requisitos de luz, riego y humedad y su estado de toxicidad para mascotas.",
@@ -1456,6 +1828,18 @@
   "t": "Gatos",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "9fb6109db3341dc3": {
+  "src": "ideal_humidity_percent",
+  "t": "ideal_humidity_percent",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9ff4f2104ab32095": {
+  "src": "No. They are a normalization of standard horticultural references, not instrument readings: a light category maps to a fixed Lux band, and watering, temperature and humidity come from plant-type and family profiles. The {0} column says how each row was set: {1} plants are hand-authored (high), {2} are family-normalized (medium) and {3} use a generic default (low).",
+  "t": "No. Son una normalización de referencias hortícolas estándar, no lecturas de instrumentos: una categoría de luz corresponde a una banda fija de lux, y el riego, la temperatura y la humedad provienen de perfiles por tipo de planta y por familia. La columna {0} indica cómo se fijó cada fila: {1} plantas están redactadas a mano (high), {2} están normalizadas por familia (medium) y {3} usan un valor genérico por defecto (low).",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a11040192bed5946": {
   "src": "<0>{1} curated houseplants</0> across {2} families — quantitative light (Lux), watering days, temperature, and humidity.",
@@ -1493,6 +1877,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a31fbb8576a48005": {
+  "src": "<0>Care metrics are category-normalized, not measurements.</0> A light category maps to a standard Lux band, and watering, temperature and humidity come from plant-type and family norms. The {1} flag grades each row, so you can keep only the hand-authored ones if your use case needs them.",
+  "t": "<0>Las métricas de cuidado están normalizadas por categoría, no son mediciones.</0> Una categoría de luz corresponde a una banda estándar de lux, y el riego, la temperatura y la humedad provienen de normas por tipo de planta y por familia. El indicador {1} califica cada fila, así que puedes quedarte solo con las redactadas a mano si tu caso de uso lo requiere.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "a330ed9d02eed160": {
+  "src": "max_lux",
+  "t": "max_lux",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a353a6819e589282": {
   "src": "Interval (days)",
   "t": "Intervalo (días)",
@@ -1504,6 +1900,12 @@
   "t": "Luz",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "a37ec6b158f112b3": {
+  "src": "GBIF match and accepted name for each care-core species",
+  "t": "Coincidencia en GBIF y nombre aceptado de cada especie del núcleo de cuidados",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a49f046aa761efde": {
   "src": "Instead of subjective labels like {0} or {1}, FloraDB provides exact quantitative ranges: minimum and maximum light requirements in Lux (e.g., {2} to {3} Lux for {4}) and watering frequency intervals in days based on standard indoor climate profiles.",
@@ -1541,6 +1943,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a6e16a573fd31dbf": {
+  "src": "Toxic to cats, blank when the toxicity is {0}",
+  "t": "Tóxica para gatos; vacío cuando la toxicidad es {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a750f8707cad23e8": {
   "src": "Layer i · Taxonomy",
   "t": "Capa i · Taxonomía",
@@ -1565,6 +1973,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "a875627131e843f6": {
+  "src": "Light category, from Low to Direct Sun",
+  "t": "Categoría de luz, de Low a Direct Sun",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a8df2fec28d8948a": {
   "src": "Maximum",
   "t": "Máximo",
@@ -1583,6 +1997,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a9e6555ddfe00bba": {
+  "src": "{0} of {1} determined care-core houseplants are toxic to cats or dogs (ASPCA); light, watering, family and care statistics. Free to cite and embed.",
+  "t": "{0} de {1} plantas del núcleo de cuidados con determinación son tóxicas para gatos o perros (ASPCA); luz, riego, familias. Libre para citar e insertar.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a9e96ef09931edb6": {
   "src": "{0} ({1}) Care &amp; Toxicity Record — FloraDB",
   "t": "{0} ({1}): registro de cuidados y toxicidad — FloraDB",
@@ -1595,11 +2015,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "aa24df755a0f6e22": {
+  "src": "No. They are a normalization of standard horticultural references, not instrument readings: a light category maps to a fixed Lux band, and watering, temperature and humidity come from plant-type and family profiles. The care_confidence column says how each row was set: {0} plants are hand-authored (high), {1} are family-normalized (medium) and {2} use a generic default (low).",
+  "t": "No. Son una normalización de referencias hortícolas estándar, no lecturas de instrumentos: una categoría de luz corresponde a una banda fija de lux, y el riego, la temperatura y la humedad provienen de perfiles por tipo de planta y por familia. La columna care_confidence indica cómo se fijó cada fila: {0} plantas están redactadas a mano (high), {1} están normalizadas por familia (medium) y {2} usan un valor genérico por defecto (low).",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "aa70931baa8c54da": {
   "src": "What is the FloraDB Houseplant Care &amp; Pet-Toxicity Dataset?",
   "t": "¿Qué es el conjunto de datos FloraDB de cuidado de plantas de interior y toxicidad para mascotas?",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "aa8a934aa6776889": {
+  "src": "The free sample, {0}, holds {1} plants from {2} families with the same columns as the care core, under CC BY-NC {3} (non-commercial use). It deliberately mixes species-level, genus-inferred and unknown toxicity so you can see how the flags work. The full snapshot has all {4} care-core plants in {5} families, plus the {6}-record ASPCA toxicity layer, the {7} species taxonomic index and {8} enriched species, as SQLite, CSV and JSON.",
+  "t": "La muestra gratuita, {0}, contiene {1} plantas de {2} familias con las mismas columnas que el núcleo de cuidados, bajo CC BY-NC {3} (uso no comercial). Mezcla a propósito toxicidad a nivel de especie, inferida del género y desconocida, para que veas cómo funcionan los indicadores. El snapshot completo tiene las {4} plantas del núcleo de cuidados en {5} familias, además de la capa de toxicidad de la ASPCA con {6} registros, el índice taxonómico de {7} especies y {8} especies enriquecidas, en SQLite, CSV y JSON.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "aadec5ca0f4ea506": {
   "src": "Toxic to Dogs?",
@@ -1631,17 +2063,35 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "aceb49b211c8f626": {
+  "src": "Botanical family (GBIF backbone)",
+  "t": "Familia botánica (backbone de GBIF)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ad88b358bf182770": {
   "src": "Share of all plants",
   "t": "Proporción del total de plantas",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "add94f6395cd923b": {
+  "src": "FloraDB free sample ({0} plants, CSV)",
+  "t": "Muestra gratuita de FloraDB ({0} plantas, CSV)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ae1e30fa33906100": {
   "src": "Custom work (subsets, recurring feeds, schema mapping): from {0} — <1>contact the desk</1>",
   "t": "Trabajos a medida (subconjuntos, entregas recurrentes, mapeo de esquemas): desde {0} — <1>contacta con nosotros</1>",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ae2813b642fa6bcf": {
+  "src": "max_temp_celsius",
+  "t": "max_temp_celsius",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ae3981a840bf849a": {
   "src": "Plants at that value",
@@ -1660,6 +2110,12 @@
   "t": "Tema *",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "affd03d13eb99dd0": {
+  "src": "From the ASPCA Animal Poison Control Center's toxic and non-toxic plant lists. Where the ASPCA has an entry for the species ({0}), the record takes its dog and cat flags (is_toxic_to_dogs, is_toxic_to_cats) and clinical signs, such as oral irritation or cardiac glycoside effects. Where it has none but lists toxic members of the genus, the plant is flagged toxic as a genus-level inference ({1}). Otherwise its status is {2}, never assumed safe. No veterinarian has reviewed FloraDB's matching or its genus-level inferences.",
+  "t": "De las listas de plantas tóxicas y no tóxicas del ASPCA Animal Poison Control Center. Cuando la ASPCA tiene una entrada para la especie ({0}), el registro toma de ella los indicadores para perros y gatos (is_toxic_to_dogs, is_toxic_to_cats) y los signos clínicos, como irritación oral o efectos de glucósidos cardíacos. Cuando no la tiene pero incluye miembros tóxicos del género, la planta se marca como tóxica por inferencia a nivel de género ({1}). En los demás casos, su estado es {2}; nunca se supone segura. Ningún veterinario ha revisado las correspondencias que establece FloraDB ni sus inferencias a nivel de género.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b049265bf6597985": {
   "src": "— same light band: Medium",
@@ -1733,11 +2189,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "b7043644fd0abeef": {
+  "src": "Target relative humidity, in %",
+  "t": "Humedad relativa objetivo, en %",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b7af3cc99f041169": {
   "src": "lux light thresholds",
   "t": "umbrales de luz en lux",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b7de1a85ae40204c": {
+  "src": "Minimum healthy ambient temperature",
+  "t": "Temperatura ambiente mínima saludable",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b82d8ee484e0229c": {
   "src": "Care medians and ranges",
@@ -1757,11 +2225,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b920c0a90093e858": {
+  "src": "Toxicity data is informational, not veterinary advice. No veterinarian has reviewed FloraDB's matching or its genus-level inferences.",
+  "t": "Los datos de toxicidad son informativos, no consejo veterinario. Ningún veterinario ha revisado las correspondencias de FloraDB ni sus inferencias por género.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b9b6a121a9277f70": {
+  "src": "is_toxic_to_dogs",
+  "t": "is_toxic_to_dogs",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "baa4e9fb7e8046eb": {
   "src": "From the ASPCA Animal Poison Control Center's toxic and non-toxic plant lists. Where the ASPCA has an entry for the species ({0}), the record takes its dog and cat flags (is_toxic_to_dogs, is_toxic_to_cats) and clinical signs, such as oral irritation or cardiac glycoside effects. Where it has none but lists toxic members of the genus, the plant is flagged toxic as a genus-level inference (aspca_genus_inferred). Otherwise its status is {1}, never assumed safe. No veterinarian has reviewed FloraDB's matching or its genus-level inferences.",
   "t": "De las listas de plantas tóxicas y no tóxicas del ASPCA Animal Poison Control Center. Cuando la ASPCA tiene una entrada para la especie ({0}), el registro toma de ella los indicadores para perros y gatos (is_toxic_to_dogs, is_toxic_to_cats) y los signos clínicos, como irritación oral o efectos de glucósidos cardíacos. Cuando no la tiene pero incluye miembros tóxicos del género, la planta se marca como tóxica por inferencia a nivel de género (aspca_genus_inferred). En los demás casos, su estado es {1}; nunca se supone segura. Ningún veterinario ha revisado las correspondencias que establece FloraDB ni sus inferencias a nivel de género.",
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
+ },
+ "bb020836b61b6324": {
+  "src": "toxicity_symptoms",
+  "t": "toxicity_symptoms",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "bb07773b54394694": {
   "src": "Watering intervals",
@@ -1835,6 +2321,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "c33f059b0ca7725f": {
+  "src": "family",
+  "t": "family",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c34e1af2fef9bc56": {
   "src": "Download SVG",
   "t": "Descargar SVG",
@@ -1859,11 +2351,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "c542d07b1b9d2532": {
+  "src": "<0>Plant-ID and plant-care apps</0> that show care targets and a pet-safety answer next to an identified species.",
+  "t": "<0>Aplicaciones de identificación y cuidado de plantas</0> que muestran objetivos de cuidado y una respuesta sobre seguridad para mascotas junto a una especie identificada.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c58aa83fd84d7184": {
   "src": "Median max lux",
   "t": "Mediana de lux máx.",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
+ },
+ "c5a87bb0f20a7dd8": {
+  "src": "Reference to one representative CC-licensed image, not redistributed",
+  "t": "Referencia a una imagen representativa con licencia CC, no redistribuida",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c605fa14d66f968a": {
   "src": "The page you're looking for doesn't exist or may have moved.",
@@ -1883,11 +2387,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
  },
+ "c778b8dd9b24b377": {
+  "src": "The snapshot costs {0}, paid once by card through Stripe, with no subscription. The download starts straight after payment, and the download page stays valid for re-downloads. Under the FloraDB Commercial License, one organization may use the data internally and build it into its own apps, products and services, including commercial ones; it may not resell or redistribute the dataset as a standalone data product. Credit GBIF and the ASPCA where you show their data. The free sample and the documentation in the public repository are licensed CC BY-NC {1}.",
+  "t": "El snapshot cuesta {0}, en un pago único con tarjeta a través de Stripe, sin suscripción. La descarga empieza justo después del pago, y la página de descarga sigue siendo válida para volver a descargar. Según la FloraDB Commercial License, una organización puede usar los datos internamente e integrarlos en sus propias aplicaciones, productos y servicios, incluidos los comerciales; no puede revender ni redistribuir el conjunto de datos como producto de datos independiente. Da crédito a GBIF y a la ASPCA donde muestres sus datos. La muestra gratuita y la documentación del repositorio público tienen licencia CC BY-NC {1}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c88169dfda449cf2": {
   "src": "BOTANICAL FAMILY HUB",
   "t": "ÍNDICE DE FAMILIA BOTÁNICA",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "c8b94aa8c8f6884b": {
+  "src": "toxicity_status",
+  "t": "toxicity_status",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ca31685409669c60": {
   "src": "Example specimen record",
@@ -1900,6 +2416,12 @@
   "t": "Plantas con cuidados curados",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "cb734255b657ec1b": {
+  "src": "Whether the referenced image's licence allows commercial use",
+  "t": "Si la licencia de la imagen referenciada permite el uso comercial",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "cc2b72ddc2988eb4": {
   "src": "It is a low to bright-light species that thrives between {0} and {1} lux.",
@@ -1930,6 +2452,12 @@
   "t": "Cada nombre se coteja con el <0>GBIF Taxonomic Backbone</0>: nombres aceptados canónicos, sinónimos conservados ({1}) y un {2} para volver a verificar cada coincidencia a nivel de especie.",
   "by": "claude-opus-5-5",
   "at": "2026-11-07"
+ },
+ "cd3d3763ee364359": {
+  "src": "GBIF backbone key and the GBIF species page the name was checked against",
+  "t": "Clave del backbone de GBIF y la página de la especie en GBIF con la que se cotejó el nombre",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "cd6cb2718d6e2828": {
   "src": "FloraDB — Botanical Houseplant Care &amp; Pet-Toxicity Snapshot · <0>Get Full Relational Dataset ({1})</0>",
@@ -1973,6 +2501,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "d3ca520fc3ab2530": {
+  "src": "{0} Columns",
+  "t": "{0} columnas",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d404968ea90b07f1": {
   "src": "Medium",
   "t": "Media",
@@ -1984,6 +2518,12 @@
   "t": "Cuidado cuantitativo de plantas de interior + toxicidad para mascotas de la ASPCA + taxonomía GBIF, verificable registro a registro.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "d53fb092ec011c0e": {
+  "src": "Healthy ambient temperature range, in °C",
+  "t": "Rango saludable de temperatura ambiente, en °C",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d7383b69a7008f7b": {
   "src": "Watering Frequency",
@@ -2033,6 +2573,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "dc7679a6f68bdfd6": {
+  "src": "light_requirement_level",
+  "t": "light_requirement_level",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "dcb055e26f1031d9": {
   "src": "<0>ASPCA pet toxicity</0> — {1} determinations with clinical signs; dog/cat flags on the care core, never guessed \"safe.\"",
   "t": "<0>Toxicidad para mascotas de la ASPCA</0>: {1} determinaciones con signos clínicos; indicadores de perro/gato en el núcleo de cuidados, nunca se supone \"segura\".",
@@ -2045,6 +2591,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "dd26c084c1daf741": {
+  "src": "<0>Field Guide</0> · The Columns of Each Plant Record",
+  "t": "<0>Guía de campos</0> · Las columnas de cada registro de planta",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "dd3329b9f2db758c": {
   "src": "<0>Home</0> › Botanical family directory",
   "t": "<0>Inicio</0> › Directorio de familias botánicas",
@@ -2056,6 +2608,12 @@
   "t": "{0} de {1} es tóxica para gatos o perros, según los datos de la ASPCA.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ddf2056bcdd4d1d8": {
+  "src": "Instead of subjective labels like {0} or {1}, FloraDB gives numeric ranges: minimum and maximum light in Lux (e.g., {2} to {3} Lux for {4}) and a watering interval in days, based on standard indoor climate profiles. They are category-normalized values, not per-plant measurements.",
+  "t": "En lugar de etiquetas subjetivas como {0} o {1}, FloraDB da rangos numéricos: luz mínima y máxima en lux (p. ej., de {2} a {3} lux para {4}) y un intervalo de riego en días, basados en perfiles climáticos estándar de interior. Son valores normalizados por categoría, no mediciones por planta.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "de39f4653e0c7009": {
   "src": "Method, reuse and citation",
@@ -2075,6 +2633,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "decb89c46e04ed62": {
+  "src": "Clinical ingestion signs listed by the ASPCA",
+  "t": "Signos clínicos de ingestión listados por la ASPCA",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "def9323774259207": {
   "src": "{0} spans {1} houseplant in the FloraDB free sample ({2} lux light range, watering every {3} days, {4} of {5} toxic to pets).",
   "t": "{0} abarca {1} planta de interior en la muestra gratuita de FloraDB (luz de {2} lux, riego cada {3} días, {4} de {5} tóxica para mascotas).",
@@ -2092,6 +2656,12 @@
   "t": "Índice taxonómico de especies",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "e0d845167331b341": {
+  "src": "How often is FloraDB updated?",
+  "t": "¿Con qué frecuencia se actualiza FloraDB?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e11aa1d405ea5605": {
   "src": "Determination",
@@ -2123,6 +2693,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "e338e8e3d1ddeb83": {
+  "src": "enum",
+  "t": "enumeración",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e3f702486bcec4cf": {
   "src": "Pressed Mode",
   "t": "Modo prensado",
@@ -2134,6 +2710,12 @@
   "t": "Epipremnum aureum (poto dorado)",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "e4ee9e938a428d27": {
+  "src": "<0>Last data update:</0> the {1} snapshot (edition {2}). Names are re-checked against GBIF every month, and the ASPCA list was last crawled on {3}. A purchase always delivers the newest monthly build.",
+  "t": "<0>Última actualización de datos:</0> el snapshot del {1} (edición {2}). Los nombres se vuelven a cotejar con GBIF cada mes, y la lista de la ASPCA se rastreó por última vez el {3}. Una compra siempre entrega la compilación mensual más reciente.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e4fda94b1e8980a8": {
   "src": "⚠️ Not Verified",
@@ -2189,6 +2771,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "e8c3bba27b643ba7": {
+  "src": "common_name",
+  "t": "common_name",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e9953f687c8dab6c": {
   "src": "Medium to Low",
   "t": "Media a baja",
@@ -2201,11 +2789,29 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "ea147a3286b1db2f": {
+  "src": "Are the care values measured for each plant?",
+  "t": "¿Se miden los valores de cuidado para cada planta?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ebaaade16c5915d6": {
   "src": "top {0} families by entries",
   "t": "las {0} primeras familias por número de entradas",
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
+ },
+ "ec194d6f92bfed33": {
+  "src": "Target relative humidity",
+  "t": "Humedad relativa objetivo",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "ecb252044b5ea0f6": {
+  "src": "string",
+  "t": "cadena",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ecdbf6d88010af2a": {
   "src": "Free Sample",
@@ -2218,6 +2824,12 @@
   "t": "{0} ({1}) necesita {2} lux de luz, riego cada {3} días; toxicidad para mascotas no verificada. De la familia {4}…",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ecf4daf99cb0a62e": {
+  "src": "care_confidence",
+  "t": "care_confidence",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "eea36a416006e8f0": {
   "src": "Median watering (days)",
@@ -2242,6 +2854,12 @@
   "t": "Todas las familias botánicas de la muestra gratuita de FloraDB, cada una con las plantas de interior que contiene, sus requisitos de cuidado y su toxicidad para mascotas.",
   "by": "claude-opus-5-5",
   "at": "2026-11-08"
+ },
+ "f0ee89739aa5e730": {
+  "src": "Monthly. Each monthly run re-checks every care-core name against GBIF, tops up the species enrichment and rebuilds the snapshot; the ASPCA toxicity layer is re-crawled about once a quarter. A purchase delivers the newest monthly build. The current data is from the {0} snapshot (edition {1}); the ASPCA list was last crawled on {2}.",
+  "t": "Cada mes. Cada ejecución mensual vuelve a cotejar con GBIF todos los nombres del núcleo de cuidados, completa el enriquecimiento de especies y reconstruye el snapshot; la capa de toxicidad de la ASPCA se vuelve a rastrear aproximadamente una vez por trimestre. Una compra entrega la compilación mensual más reciente. Los datos actuales son del snapshot del {0} (edición {1}); la lista de la ASPCA se rastreó por última vez el {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f2193f60befc3ddf": {
   "src": "{0} plants, {1} with a determination",
@@ -2273,6 +2891,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f367deb937189e85": {
+  "src": "Primary English common name; botanical family (GBIF backbone)",
+  "t": "Nombre común principal en inglés; familia botánica (backbone de GBIF)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f3eba7f0d9ed11af": {
   "src": "{0} — {1} houseplants | FloraDB",
   "t": "{0} — {1} plantas de interior | FloraDB",
@@ -2303,11 +2927,29 @@
   "by": "claude-opus-5-5",
   "at": "2026-10-04"
  },
+ "f769ae8514ff55af": {
+  "src": "What the download contains",
+  "t": "Qué contiene la descarga",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f7f24b536bbb1109": {
+  "src": "Recommended watering interval, in days",
+  "t": "Intervalo de riego recomendado, en días",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f7f4ac15e4445153": {
   "src": "Quantitative Care Thresholds",
   "t": "Umbrales cuantitativos de cuidado",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "f7f7bbc0262fbc20": {
+  "src": "<0>Images are references only.</0> The dataset stores an image URL with its licence, not the picture. Only {1} image references are CC BY or {2}; filter on {3} before any commercial display.",
+  "t": "<0>Las imágenes son solo referencias.</0> El conjunto de datos guarda la URL de una imagen con su licencia, no la imagen. Solo {1} referencias de imagen son CC BY o {2}; filtra por {3} antes de cualquier uso comercial.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f875147f5125dbed": {
   "src": "Light Level Profile",
@@ -2320,6 +2962,18 @@
   "t": "¿Qué formatos de base de datos y exportaciones incluye el snapshot de FloraDB?",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "f986fa5cfc4510e6": {
+  "src": "GBIF taxonomic index: names and families only, no care data",
+  "t": "Índice taxonómico de GBIF: solo nombres y familias, sin datos de cuidados",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f9b2b2281e58e268": {
+  "src": "Origin of the determination: {0}, {1} or {2}",
+  "t": "Origen de la determinación: {0}, {1} o {2}",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f9f5e219055db1dd": {
   "src": "botanical dataset",
